@@ -1,0 +1,217 @@
+/* =====================
+   Global Styles
+===================== */
+* {
+    box-sizing: border-box;
+}
+
+/* Sticky footer layout */
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #f4f9ff, #dbeafe);
+    color: #333;
+
+    /* Sticky footer setup */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main content expands */
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* =====================
+   Header & Navbar
+===================== */
+.main-header {
+    background: #1e3c72;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #facc15;
+}
+
+/* Back Button */
+.back-btn {
+    background: #facc15;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background: #eab308;
+}
+
+/* =====================
+   Images
+===================== */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* =====================
+   Movie Cards
+===================== */
+.movie {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.movie img {
+    width: 100px;
+    border-radius: 6px;
+}
+
+/* =====================
+   Map Styling
+===================== */
+.map-container {
+    text-align: center;
+}
+
+.map {
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #ddd;
+    border-radius: 12px;
+}
+
+/* Bigger centered map */
+.large-map {
+    width: 90%;
+    max-width: 900px;
+}
+
+/* =====================
+   Forms
+===================== */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #1e3c72;
+}
+
+/* =====================
+   Shops Grid Layout
+===================== */
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* Individual shop item */
+.list-item {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Shop images centered */
+.list-item img {
+    width: 100%;
+    max-width: 180px;
+    margin: 0 auto 10px;
+    display: block;
+}
+
+/* Shop links below image */
+.list-item a {
+    display: block;
+    font-weight: bold;
+    text-decoration: none;
+    color: #1e3c72;
+}
+
+.list-item a:hover {
+    text-decoration: underline;
+}
+
+/* =====================
+   Footer (Sticky)
+===================== */
+footer {
+    margin-top: auto;
+    padding: 15px;
+    text-align: center;
+    background: #1e3c72;
+    color: white;
+}
+
+/* =====================
+   Responsive Design
+===================== */
+@media (max-width: 600px) {
+    .movie {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
